@@ -9,4 +9,4 @@ Most do work. For what I know, 3 don't work.
 Through the Homestar Runner wiki, and various other sources.
 
 ## Do these games work on mobile devices?
-Some might, but most don't. It is not reccomended to play these games on mobile.
+Some might, but most don't. It is not recommended to play these games on mobile.
